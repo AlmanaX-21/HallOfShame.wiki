@@ -41,3 +41,6 @@
 
 13.
 <img width="700" height="439" alt="image" src="https://github.com/user-attachments/assets/8ed800b6-64b7-40d9-b08d-dfea6727e12d" />
+
+14.
+<img width="504" height="221" alt="image" src="https://github.com/user-attachments/assets/14ec4028-2a10-46d7-995b-ba222913137c" />
