@@ -62,3 +62,6 @@
 
 20.
 <img width="625" height="122" alt="image" src="https://github.com/user-attachments/assets/514aa90b-2967-4e5d-b313-e1e2c1f20160" />
+
+21.
+<img width="628" height="127" alt="image" src="https://github.com/user-attachments/assets/db85a9aa-2bf5-4d64-98d8-2173a0b30330" />
