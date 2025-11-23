@@ -74,3 +74,6 @@
 
 24.
 <img width="1522" height="1221" alt="image" src="https://github.com/user-attachments/assets/a9ac1dfc-a535-4f70-87de-0d2f835ca64d" />
+
+25.
+<img width="565" height="87" alt="image" src="https://github.com/user-attachments/assets/e023a5ff-80b7-4dd1-8c9a-026922a1cdb5" />
